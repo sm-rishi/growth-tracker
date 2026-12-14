@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/addskilldialog.tsx","./src/components/mentorchatpanel.tsx","./src/components/nativedialog.tsx","./src/components/practicelogger.tsx","./src/components/settingsdialog.tsx","./src/components/skilldetaildialog.tsx","./src/components/skillroadmapboard.tsx"],"version":"5.9.3"}
